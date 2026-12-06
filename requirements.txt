@@ -1,0 +1,4 @@
+# Core dependencies for the maritime SAR UAV adaptive frame sampling benchmark
+# For GPU acceleration, install CUDA-enabled PyTorch first: https://pytorch.org/get-started/locally/
+ultralytics>=8.0.0
+matplotlib>=3.7.0

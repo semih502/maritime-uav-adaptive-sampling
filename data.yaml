@@ -1,0 +1,8 @@
+# İnce ayar veri tanımı. Değerlendirmede kullanılan val videoları burada YOK.
+# Eğitim: train videoları (7 ve 16 hariç), her 10 karede bir.
+# Doğrulama: train videoları 7 ve 16, her 10 karede bir.
+path: .
+train: yolo_train/images
+val: yolo_dogrulama/images
+names:
+  0: kisi

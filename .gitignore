@@ -1,0 +1,92 @@
+# =============================================================================
+# Python, Virtual Environments & Caches
+# =============================================================================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.cache
+
+# =============================================================================
+# IDE & OS Artifacts
+# =============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =============================================================================
+# Datasets, Derived YOLO Splits & Training Runs
+# =============================================================================
+Compressed/
+datasets/
+data/
+yolo_train/
+yolo_dogrulama/
+yolo_egitim/
+yolo_val/
+runs/
+
+# =============================================================================
+# Media Files (Images & Videos — exclude raw data, keep figure assets only)
+# =============================================================================
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.bmp
+*.tif
+*.tiff
+*.png
+*.PNG
+!assets/
+!assets/*.png
+!assets/**/*.png
+
+# =============================================================================
+# Model Weights & Checkpoints
+# =============================================================================
+*.pt
+*.pth
+*.onnx
+*.weights
+*.ckpt
+*.safetensors
+*.engine
+
+# =============================================================================
+# Large Detection Caches, Annotations & Unarchived Run Outputs
+# =============================================================================
+*.json
+*.jsonl
+*.csv
+!results/
+!results/*/
+!results/**/sonuclar.csv
+/sonuclar/
+/sonuclar_*/
+instances_*.json
+tespitler*.jsonl
+deneme_tespit.jsonl
+
+# =============================================================================
+# Proposal Documents & Local Session Notes
+# =============================================================================
+*.pdf
+*.docx
+*.doc
+UYZ_beyani.txt
+CLAUDE.md
